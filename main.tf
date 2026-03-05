@@ -1,4 +1,4 @@
-provide "aws"{
+provider "aws"{
     region = "eu-north-1"
 }
 
@@ -7,6 +7,6 @@ resource "aws_instance" "demo"{
     instance_type = "t3.micro"
 
     tags = {
-        Name = "git-terraform-ec2"
+        Name = "terraform-ec2-demo"
     }
 }
